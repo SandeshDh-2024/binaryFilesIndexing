@@ -1,0 +1,12 @@
+geneRecords
+geneRecords.exe
+geneRecords_dbg
+geneRecords_opt
+geneRecords_san
+a.out
+*.o
+*.obj
+*.out
+
+sorted_samples.bin
+samples.bin
